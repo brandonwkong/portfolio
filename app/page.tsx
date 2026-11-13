@@ -23,7 +23,7 @@ export default function Home() {
             <h1 className="text-4xl font-extrabold sm:text-5xl">Hi, I&apos;m Brandon</h1>
             <p className="mx-auto mt-4 max-w-2xl text-xl leading-relaxed text-white/70">
               I'm a 3rd-year Computer Engineering student at the University of Waterloo working at the intersection of AI
-              and software. Interested in distributed systems, scaling, and all things AI!
+              and software. Currently exploring inference engineering, kernel programming and performance engineering!
             </p>
           </ScrollReveal>
         </section>

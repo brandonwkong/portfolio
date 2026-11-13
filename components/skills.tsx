@@ -4,7 +4,7 @@ import ScrollReveal from "@/components/scroll-reveal"
 const skillGroups = [
   {
     title: "Coding Languages",
-    skills: ["Python", "TypeScript", "JavaScript", "C++", "SQL", "HTML", "CSS"],
+    skills: ["Go", "Python", "TypeScript", "JavaScript", "C++", "SQL", "HTML", "CSS"],
   },
   {
     title: "Frameworks",

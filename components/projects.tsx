@@ -3,6 +3,20 @@ import ScrollReveal from "@/components/scroll-reveal"
 
 const projects: Project[] = [
   {
+    title: "Flux",
+    description:
+      "Single-process LLM inference runtime built to learn inference engineering (WIP)",
+    tech: ["Python", "FastAPI", "PyTorch", "asyncio"],
+    github: "https://github.com/brandonwkong/Flux",
+  },
+  {
+    title: "Kernel Playground",
+    description:
+      "Learning repo for GPU kernel programming, building intuition for memory-bound vs. compute-bound performance starting with RMSNorm.",
+    tech: ["Python", "PyTorch", "CUDA"],
+    github: "https://github.com/brandonwkong/kernel_playground",
+  },
+  {
     title: "ClassiMail: Email Classifier + Recommendation System",
     description:
       "Full-stack Gmail classifier using OpenAI to categorize job-related emails with real-time filtering and sender extraction, plus a PyTorch model predicting email relevance and engagement.",
