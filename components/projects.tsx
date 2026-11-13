@@ -3,14 +3,14 @@ import ScrollReveal from "@/components/scroll-reveal"
 
 const projects: Project[] = [
   {
-    title: "Flux",
+    title: "Flux (WIP)",
     description:
-      "Single-process LLM inference runtime built to learn inference engineering (WIP)",
+      "Single-process LLM inference runtime built to learn inference engineering",
     tech: ["Python", "FastAPI", "PyTorch", "asyncio"],
     github: "https://github.com/brandonwkong/Flux",
   },
   {
-    title: "Kernel Playground",
+    title: "Kernel Playground (WIP)",
     description:
       "Learning repo for GPU kernel programming, building intuition for memory-bound vs. compute-bound performance starting with RMSNorm.",
     tech: ["Python", "PyTorch", "CUDA"],
