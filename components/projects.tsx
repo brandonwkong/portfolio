@@ -3,6 +3,13 @@ import ScrollReveal from "@/components/scroll-reveal"
 
 const projects: Project[] = [
   {
+    title: "Pulse",
+    description:
+      "Time-series metrics store written from scratch in Go, with HTTP ingestion, write-ahead log durability, and tag-filtered time-range queries.",
+    tech: ["Go"],
+    github: "https://github.com/brandonwkong/Pulse",
+  },
+  {
     title: "Flux (WIP)",
     description:
       "Single-process LLM inference runtime built to learn inference engineering",
