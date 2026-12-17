@@ -4,7 +4,7 @@ import Experience from "@/components/experience"
 import Projects from "@/components/projects"
 import Skills from "@/components/skills"
 import ScrollReveal from "@/components/scroll-reveal"
-import { FaGithub, FaLinkedin } from "react-icons/fa"
+import { FaFileAlt, FaGithub, FaLinkedin } from "react-icons/fa"
 import { MdEmail } from "react-icons/md"
 
 export default function Home() {
@@ -73,6 +73,15 @@ export default function Home() {
               className="text-[#EA4335] transition-transform duration-200 hover:scale-110"
             >
               <MdEmail size={32} />
+            </a>
+            <a
+              href="/Resume_BrandonKongAI.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Resume"
+              className="text-white/80 transition-transform duration-200 hover:scale-110 hover:text-white"
+            >
+              <FaFileAlt size={32} />
             </a>
           </div>
           <p className="mt-6 text-base text-white/40">&copy; Brandon Kong 2026</p>
